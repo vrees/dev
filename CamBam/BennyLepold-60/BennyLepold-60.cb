@@ -3,23 +3,25 @@
   <layers>
     <layer name="Standard" color="127,255,0">
       <objects>
-        <text id="1" p1="0,6,0" p2="-225.019817826259,-172.13642198955,0" Height="42" Font="Comic Sans MS" align="center,center" style="bold">
-          <ModificationCount>50</ModificationCount>
+        <text id="1" p1="0,6,0" p2="-225.019817826259,-172.13642198955,0" Height="42" Font="Comic Sans MS" linespace="1.2" align="center,center" style="bold">
+          <ModificationCount>55</ModificationCount>
           <mat m="Identity" />Alles Gute zum
 
  
-von den 
 MSF-Schauinsland</text>
-        <text id="3" p1="0,37,0" p2="-225.019817826259,-172.13642198955,0" Height="110" Font="Comic Sans MS" align="center,center" style="bold">
-          <ModificationCount>18</ModificationCount>
+        <text id="3" p1="0,37,0" p2="-225.019817826259,-172.13642198955,0" Height="100" Font="Comic Sans MS" align="center,center" style="bold">
+          <ModificationCount>21</ModificationCount>
           <mat m="Identity" />60</text>
+        <text id="4" p1="0,-48,0" p2="-225.019817826259,-172.13642198955,0" Height="42" Font="Comic Sans MS" align="center,center" style="bold">
+          <ModificationCount>9</ModificationCount>
+          <mat m="Identity" />von den</text>
       </objects>
       <ModificationCount>0</ModificationCount>
     </layer>
     <layer name="Platte" color="127,255,0">
       <objects>
         <rect id="2" Closed="true" p="-220,-160,0" w="440" h="320">
-          <ModificationCount>19</ModificationCount>
+          <ModificationCount>21</ModificationCount>
           <mat m="Identity" />
           <pts>
             <p>-220,-160,0</p>
@@ -68,6 +70,7 @@ MSF-Schauinsland</text>
           <primitive>
             <prim>1</prim>
             <prim>3</prim>
+            <prim>4</prim>
           </primitive>
           <WorkPlane state="Default">XY</WorkPlane>
           <OptimisationMode state="Default">Experimental</OptimisationMode>
